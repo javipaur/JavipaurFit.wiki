@@ -2,7 +2,7 @@
 
 **Bienvenidos a la Wiki del proyecto JavipaurFit 2016**
 
-Este proyecto ha sido desarrollado por Javier Palacio.
+proyecto desarrollado por Javier Palacio.
 
 
 Este proyecto consiste en leer los datos de google Fit del usuario predeterminado y después hacer un ranking y representar esos datos en unas gráficas individualizadas por usuario.
