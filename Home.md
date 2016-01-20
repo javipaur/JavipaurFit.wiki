@@ -5,8 +5,8 @@
 proyecto desarrollado por Javier Palacio.
 
 
-Este proyecto consiste en leer los datos de google Fit del usuario predeterminado y después hacer un ranking y representar esos datos en unas gráficas individualizadas por usuario.
-De esta manera llevar un pequeño control personal de el ejercicio desarrollado por el usuario de una forma fácil rápida y vistosa.
+Este proyecto consiste en leer los datos de google Fit del usuario predeterminado y después hacer un ranking y represnetarlos en unas gráficas individualizadas por usuario.
+De esta manera lleva un pequeño control personal de el ejercicio desarrollado por el usuario de una forma fácil rápida y vistosa.
 De esta forma creamos interacción de los usuarios con las nuevas tecnologías y deporte.
 La app esta enfocado al los alumnos de la clase de Educación Física. 
 
