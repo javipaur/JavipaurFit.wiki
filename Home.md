@@ -33,3 +33,6 @@ Esta librería de js la usamos en el entorno cliente web para dibujar los datos 
 **GoogleFit**
 
 Con esta librería lo que hacemos es recoger por un lado los datos del usuario  y pedir los permisos a google para que nos deje leer los datos de Google fit como son los pasos.
+
+
+![cap3](http://javierpalacio.es/Parse/cap3.jpg)
